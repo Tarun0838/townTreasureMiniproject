@@ -1,0 +1,24 @@
+.star-rating {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star {
+  font-size: 20px;
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.1s;
+}
+
+.star.filled {
+  color: #ffc107;
+}
+
+.star-rating:not(.readonly) .star:hover,
+.star-rating:not(.readonly) .star:hover ~ .star {
+  color: #ffc107;
+}
+
+.star-rating.readonly .star {
+  cursor: default;
+}

@@ -1,0 +1,28 @@
+.add-place-page {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.add-place-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 32px;
+}
+
+.add-place-card h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.add-place-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.file-count {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #666;
+}
